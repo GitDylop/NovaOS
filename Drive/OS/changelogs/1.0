@@ -1,0 +1,8 @@
+Version 1.0
+
+- Terminal I/O access.
+
+Functions added:
+
+    - echo - prints 2nd argument.
+    - quit - stops the os program.

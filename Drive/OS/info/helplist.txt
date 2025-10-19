@@ -1,0 +1,20 @@
+
+    ~~~~~   HELP MENU   ~~~~~
+
+    Enter 'help [command group] [command] ...' for detailed explanation
+
+    List of commands:
+
+        ---   ---
+        say         about       clear       help        quit
+
+        --- os ---
+        changelog
+
+        --- file ---
+        list        open        new         delete      name
+        clone       edit
+
+        --- user ---
+        list        switch      new         delete      role
+        rename

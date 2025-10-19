@@ -1,0 +1,17 @@
+Version 1.2
+
+- Users folder added
+- users.json added
+
+Functions added:
+    - user - user management functions.
+        ├─ list - lists all users in os.
+        ├─ switch - switches active user root folder to selected users in 3rd argument root folder.
+        ├─ new - creates new user with role 'user' with username in 3rd argument.
+        ├─ delete - removes user with name in 3rd argument if it's doesn't has 'admin' role.
+        ├─ rename - changes user with name in 3rd argument, username with 4th argument.
+        ╰─ role - changes the role of the user with name in 3rd argument to role in 4th argument.
+
+Functions moddified:
+    - file - no longer based on OS root Drive, but on active user.
+    - file move - renamed to name. Also can be used for renaming files
